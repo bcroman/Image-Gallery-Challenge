@@ -24,19 +24,40 @@ header {
 }
 
 nav {
-    display: flex;
-    margin-left: 40px;
-    background-color: #eee;
+  display: flex;
+  margin-left: 40px;
+  background-color: #eee;
 }
 
 nav a {
-    padding: 12px 15px;
-    text-decoration: none;
-    color: #333;
-    text-transform: uppercase;
-    font-size: 14px;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #333;
+  text-transform: uppercase;
+  font-size: 14px;
 }
 
 nav a:hover {
-    background-color: #aaa;
+  background-color: #aaa;
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  padding-left: 20px;
+  color: white;
+}
+
+.header-tools input {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.header-tools span {
+  font-size: 20px;
+  cursor: pointer;
 }
