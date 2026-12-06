@@ -205,6 +205,11 @@ footer p {
     grid-auto-rows: 250px;
   }
 
+  .gallery img:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
   header {
     flex-wrap: wrap;
     gap: 15px;
