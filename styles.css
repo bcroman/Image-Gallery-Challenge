@@ -102,3 +102,48 @@ nav a:hover {
 .gallery img:nth-child(9) {
   grid-column: span 2;
 }
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: none;
+    grid-auto-rows: 250px;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav,
+  .header-tools {
+    margin-left: 0;
+  }
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .gallery img:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-tools {
+    padding-left: 0;
+  }
+}
